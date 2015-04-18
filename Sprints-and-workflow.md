@@ -11,3 +11,7 @@
 * **Getting apikey from commandline and usign it**  I wanted the user to have to give apikey as a commandline argument and then use that apikey throughout the application. I tried all bunch of things and finally thought I had it by using an atom that the main updates with the key (see core.clj, line )
     
    `(def apikey (atom {}))`
+
+    `(defn -main [& args] 
+    (swap! apikey conj {:apikey args}))
+`
