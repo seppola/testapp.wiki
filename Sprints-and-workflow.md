@@ -26,6 +26,7 @@ The repo can be cloned from here [https://github.com/seppola/testapp](https://gi
 * **create-url** takes apikey, country and city as arguments and forms an url to fetch the data
 * **dataa** fetches the xml data from the api and parses it
 * **currento** makes a zipper out of parsed data structure and navigates the tree to current_conditions tag
+* finally, **getweather** is the function that returns weather conditions, i.e. : weather tag to the core.xlj:s weather-function.
 
 ###Problems/Challenges: 
 * **Xml/zipper**: Can it really be this difficult to get data out of xml? I must have done something wrong (see xmlstuff.clj and functions currento and getweather) - but for the life of me couldn't figure out how to get certain data pieces like : weather (which corresponds to < weather > </ weather > ) as simple as you can do with json.  I retrieved the whole xml, parsed it into a clojure structure and then used zipper to get to current_observation and finally to the weather. 
