@@ -19,6 +19,7 @@ The repo can be cloned from here [https://github.com/seppola/testapp](https://gi
 
 * starts the server and forms the page of the site. It was suppose to use an atom to store commandline argument as the apikey from the user (for the wunderground api), but I wasn't able to get it to work. Eventually I guess one should store the apikey to db. 
 * **getcountry** takes city (such as "Tampere") as argument and forms country out of it. This was probably stupid but I thought that the frontend would just pass city to the backend. 
+* **weather** calls xmlstuff to create url for an observation of certain country and city and apikey.
 
 **xmlstuff.clj**
  
