@@ -42,7 +42,7 @@ http://185.26.48.193/
 This works in repl, but when I run the whole program I get an NullPointer exception from xmlstuff. It seems that somehow the function calls are made with an empty key and thus the data sequence is empty. That causes, I guess, NullPointer Exception when the zipper tries to do zip/down zip/right etc. I just don't understand why this works in repl. I even printed out the value of @apikey at different stages, but didn't find the error. 
 
 ### What I learned/did
-* Did a videocast course on webdevelopment with Clojure
+* Did a videocast course on web development with Clojure
 * Tested Mongodb, watched a bunch of conference presentation on MongoDB and learned to use it.
 * Read about Monger and tried to use it a bit in core.clj. 
 * Read bunch of blog posts and tutorials on noir and luminus an wondered what framework, if any should I use.  
