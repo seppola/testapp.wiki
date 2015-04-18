@@ -1,5 +1,5 @@
 ##For this application, several resources were found useful
-I started off by going through a video course 
+I started off by going through a video course and then diving in to various books. And googling. A lot of googling.
 
 * **Building Web Applications with Clojure** -
 Explore the secrets and tricks of building Clojure web applications
