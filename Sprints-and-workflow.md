@@ -45,7 +45,7 @@ This works in repl, but when I run the whole program I get an NullPointer except
 * Did a videocast course on web development with Clojure
 * Tested Mongodb, watched a bunch of conference presentations and tutorials on MongoDB and learned (very little) to use it.
 * Read about Monger and tried to use it a bit in core.clj. 
-* Read bunch of blog posts and tutorials on noir and luminus an wondered what framework, if any should I use.  
+* Read bunch of blog posts and tutorials on noir and luminus and wondered what framework, if any, should I use.  
 * Learned about clojure projects, about the basic structure
 * Studied Mongo (enthough didin't write those functions yet)
 * Learned about commandline tools, atoms, xml/zip, compojure, ring. The xml/zip part took more than a day, for some reason I found that quite difficult.
