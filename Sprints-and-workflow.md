@@ -18,11 +18,14 @@ The repo can be cloned from here [https://github.com/seppola/testapp](https://gi
 **core.clj** 
 
 * starts the server and forms the page of the site. It was suppose to use an atom to store commandline argument as the apikey from the user (for the wunderground api), but I wasn't able to get it to work. Eventually I guess one should store the apikey to db. 
+* **getcountry** takes city (such as "Tampere") as argument and forms country out of it. This was probably stupid but I thought that the frontend would just pass city to the backend. 
 
 **xmlstuff.clj**
  
 * has functions that get the xml-data from the api and parse it and give back current weather conditions. 
-
+* **create-url** takes apikey, country and city as arguments and forms an url to fetch the data
+* **dataa** fetches the xml data from the api and parses it
+* **currento** makes a zipper out of parsed data structure and navigates the tree to current_conditions tag
 
 ###Problems/Challenges: 
 * **Xml/zipper**: Can it really be this difficult to get data out of xml? I must have done something wrong (see xmlstuff.clj and functions currento and getweather) - but for the life of me couldn't figure out how to get certain data pieces like : weather (which corresponds to < weather > </ weather > ) as simple as you can do with json.  I retrieved the whole xml, parsed it into a clojure structure and then used zipper to get to current_observation and finally to the weather. 
