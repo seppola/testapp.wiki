@@ -40,8 +40,17 @@ The repo can be cloned from here [https://github.com/seppola/testapp](https://gi
 `
 This works in repl, but when I run the whole program I get an NullPointer exception from xmlstuff. It seems that somehow the function calls are made with an empty key and thus the data sequence is empty. That causes, I guess, NullPointer Exception when the zipper tries to do zip/down zip/right etc. I just don't understand why this works in repl. I even printed out the value of @apikey at different stages, but didn't find the error. 
 
-### What I learned
-* About clojure projects, the structure
+### What I learned/did
+* Did a videocast course on webdevelopment with Clojure
+* Tested Mongodb, watched a bunch of conference presentation on MongoDB and learned to use it.
+* Read about Monger and tried to use it a bit in core.clj. 
+* Read bunch of blog posts and tutorials on noir and luminus an wondered what framework, if any should I use.  
+* Learned about clojure projects, about the basic structure
 * Studied Mongo (enthough didin't write those functions yet)
-* Learned about commandline tools, atoms, xml/zip, compojure, ring
+* Learned about commandline tools, atoms, xml/zip, compojure, ring. The xml/zip part took more than a day, for some reason I found that quite difficult.
 * Learned how to deploy clojure program via compiling it to a .jar-file with uberjar
+
+### What I wanted to do, but didin't
+* Didin't get into unit tests or testing at all in a constructive way
+* Didin't start a CI with Capistrano (I de-prioritized it on purpose as I noticed this is taking much more time that I thought)
+* Didn't get to the part with MongoDB yet
