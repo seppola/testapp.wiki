@@ -9,10 +9,11 @@ I wanted to learn to:
 * Install nginx, configure upstart, configure proxy from 8080 to 80
 * Deploy the app by using uberjar
 
-###Result can be seen here: 
+###Results
+* Results can be seen here: 
 http://185.26.48.193/
 
-The repo can be cloned from here [https://github.com/seppola/testapp](https://github.com/seppola/testapp)
+* The repo can be cloned from here [https://github.com/seppola/testapp](https://github.com/seppola/testapp)
 
 ### Structure
 **core.clj** 
