@@ -1,4 +1,4 @@
-## Sprint 1: "Show me what's the weather is like in Tampere at the moment."
+## Sprint 1: "Show me what the weather is like in Tampere at the moment."
 * Not really the functionality asked in the assignment, but testing the api and showing results
 * No db yet, no front-end coding or cljs, just a little piece of backend with some xml solving.  
 
