@@ -7,3 +7,5 @@
 
 ###Result can be seen here: 
 ###Problems/Challenges: 
+* Xml/zipper: Is it really this difficult (see xmlstuff.clj and functions currento and getweather) - I must have done this the wrong way but for the life of me couldn't figure out how to get certain data pieces like : weather (which corresponds to <weather></weather> as simple as you can do wit json. 
+*
