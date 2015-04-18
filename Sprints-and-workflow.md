@@ -1,6 +1,7 @@
 ## Sprint 1: "Show me what's the weather is like in Tampere at the moment."
 * Not really the functionality asked in the assignment, but testing the api and showing results
 * No db yet, no front-end coding or cljs, just a little piece of backend with some xml solving.  
+
 I wanted to learn to:
 * Get into coding with Clojure
 * Learn about Ring, handlers, compojure etc
