@@ -1,4 +1,7 @@
-## Sprint 1: "Show me what's the weather is like in Tampere at the moment. 
+## Sprint 1: "Show me what's the weather is like in Tampere at the moment."
+* Not really the functionality asked in the assignment, but testing the api and showing results
+* No db yet, no front-end coding or cljs, just a little piece of backend with some xml solving.  
+I wanted to learn to:
 * Get into coding with Clojure
 * Learn about Ring, handlers, compojure etc
 * Learn to tackle xml
@@ -7,7 +10,7 @@
 
 ###Result can be seen here: 
 ###Problems/Challenges: 
-* **Xml/zipper**: Is it really this difficult (see xmlstuff.clj and functions currento and getweather) - I must have done this the wrong way but for the life of me couldn't figure out how to get certain data pieces like : weather (which corresponds to <weather></weather> as simple as you can do wit json. 
+* **Xml/zipper**: Can it really be this difficult to get data out of xml? I must have done something wrong (see xmlstuff.clj and functions currento and getweather) - but for the life of me couldn't figure out how to get certain data pieces like : weather (which corresponds to <weather></weather> as simple as you can do wit json.  I retrieved the whole xml, parsed it into a clojure structure and then used zipper to get to current_observation and finally to the weather. 
 * **Getting apikey from commandline and usign it**  I wanted the user to have to give apikey as a commandline argument and then use that apikey throughout the application. I tried all bunch of things and finally thought I had it by using an atom that the main updates with the key (see core.clj, line )
     
    `(def apikey (atom {}))`
