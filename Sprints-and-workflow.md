@@ -43,7 +43,7 @@ This works in repl, but when I run the whole program I get an NullPointer except
 
 ### What I learned/did
 * Did a videocast course on web development with Clojure
-* Tested Mongodb, watched a bunch of conference presentation on MongoDB and learned to use it.
+* Tested Mongodb, watched a bunch of conference presentations and tutorials on MongoDB and learned (very little) to use it.
 * Read about Monger and tried to use it a bit in core.clj. 
 * Read bunch of blog posts and tutorials on noir and luminus an wondered what framework, if any should I use.  
 * Learned about clojure projects, about the basic structure
