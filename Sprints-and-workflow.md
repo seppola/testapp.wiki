@@ -47,8 +47,8 @@ This works in repl, but when I run the whole program I get an NullPointer except
 * Read about Monger and tried to use it a bit in core.clj. 
 * Read bunch of blog posts and tutorials on noir and luminus and wondered what framework, if any, should I use.  
 * Learned about clojure projects, about the basic structure
-* Studied Mongo (enthough didin't write those functions yet)
-* Learned about commandline tools, atoms, xml/zip, compojure, ring. The xml/zip part took more than a day, for some reason I found that quite difficult.
+* Studied Mongo (eventhough didin't write those functions yet)
+* Learned about Clojure commandline tools, atoms, xml/zip, compojure, ring. The xml/zip part took more than a day, for some reason I found that quite difficult.
 * Learned how to deploy clojure program via compiling it to a .jar-file with uberjar
 
 ### What I wanted to do, but didin't
