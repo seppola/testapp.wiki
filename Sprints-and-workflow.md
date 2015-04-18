@@ -15,3 +15,4 @@
     `(defn -main [& args] 
     (swap! apikey conj {:apikey args}))
 `
+This works in repl, but when I run the whole program I get an NullPointer exception from xmlstuff. It seems that somehow the function calls are made with an empty key and thus the data sequence is empty. That causes, I guess, NullPointer Exception when the zipper tries to do zip/down zip/right etc. I just don't understand why this works in repl. I even printed out the value of @apikey at different stages, but didn't find the error. 
