@@ -13,9 +13,7 @@ in dbs.clj
 * use collections "Tampere", "London", "Durham"
 * As an example, one observation in collection is:
  
-	`{:weather "mostly cloudy"`
-	:temperature 8.6
-	:wind 9.7}`
+	`{:weather "mostly cloudy" :temperature 8.6 :wind 9.7}`
 
 * In xml, these correspond to `<current_observation>`'s children:
  	 
