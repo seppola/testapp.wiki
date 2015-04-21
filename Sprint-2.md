@@ -18,7 +18,7 @@ in dbs.clj
 
 * In xml, these correspond to <current_observation>'s children:
  	 
-    `weather> Clear</weather> `
+    `<weather> Clear</weather> `
 
     `<temp_c>8.6</temp_c>`
 
