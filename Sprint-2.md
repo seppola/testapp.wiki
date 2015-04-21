@@ -16,7 +16,7 @@ in dbs.clj
 	:temperature temp_c
 	:wind wind_kph}
 
-* In xml, these correspond to <current_observation>'s children:
+* In xml, these correspond to `<current_observation>`'s children:
  	 
     `<weather> Clear</weather> `
 
