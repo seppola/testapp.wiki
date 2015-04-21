@@ -7,7 +7,7 @@ In this sprint I want to
 
 ### About MongoDB  & Monger
 In main
-* establish connection to "weatherobs"
+* Establish connection to "weatherobs"
 
 In dbs.clj
 * Use collections "Tampere", "London", "Durham"
