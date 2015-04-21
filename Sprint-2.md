@@ -17,12 +17,15 @@ in dbs.clj
 	:wind wind_kph}
 
 * In xml, these correspond to <current_observation>'s children:
- 	
+ 	 
+    `weather> Clear</weather> `
+    `<temp_c>8.6</temp_c>`
+    `<wind_kph>9.7</wind_kph>`
+
      `<weather> Clear</weather> 
+	`<temp_c>8.6</temp_c>` 
 
-	<temp_c>8.6</temp_c> 
-
-	<wind_kph>9.7</wind_kph>`
+	`<wind_kph>9.7</wind_kph>``
 
         <weather> Clear</weather> 
 	<temp_c>8.6</temp_c> 
