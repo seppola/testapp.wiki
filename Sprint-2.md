@@ -6,11 +6,11 @@ In this sprint I want to
 * Learn to use Monger
 
 ### About MongoDB  & Monger
-in main
+In main
 * establish connection to "weatherobs"
 
-in dbs.clj
-* use collections "Tampere", "London", "Durham"
+In dbs.clj
+* Use collections "Tampere", "London", "Durham"
 * As an example, one observation in collection is:
  
 	`{:weather "mostly cloudy" :temperature 8.6 :wind 9.7}`
