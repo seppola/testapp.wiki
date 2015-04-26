@@ -24,13 +24,17 @@ In dbs.clj
     `<wind_kph>9.7</wind_kph>`
 
 ### Functions for Mongo
-* In core.clj we call dbs.clj's storedb
+* In core.clj we call dbs.clj's getobs and storeobs that store an observation for a particular date, if there is not yet a stored record of that observation (for that day & city)
 
 `(defn getconditions [date city apikey]`
 
 `(if (empty? (dbs/getobs date city))`
+
 `(dbs/storeobs date city (weather city apikey))`
 
 `(dbs/getobs date city)))`
+
+
+* In xml.clj we try to get the observations by parsing the xml (with no luck) with `(defn getweathernow [country city apikey])` and `(defn getweatherfuture [country city apikey date]` 
 
 
