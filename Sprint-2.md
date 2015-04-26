@@ -24,14 +24,11 @@ In dbs.clj
     `<wind_kph>9.7</wind_kph>`
 
 ### Functions for Mongo
-* In core.clj 
+* In core.clj we call dbs.clj's storedb
 
-`(defn weather [city apikey date]`
-
-`(if (= date (c/to-long (t/today)))`
-
-`(xmlstuff/getweathernow (getcountry city) city apikeytest)`
-
-`(xmlstuff/getweatherfuture (getcountry city) city apikeytest date)))`
+`(defn getconditions [date city apikey]`
+`(if (empty? (dbs/getobs date city))`
+`(dbs/storeobs date city (weather city apikey))`
+`(dbs/getobs date city)))`
 
 
