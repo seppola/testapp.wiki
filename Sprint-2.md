@@ -27,8 +27,11 @@ In dbs.clj
 * In core.clj 
 
 `(defn weather [city apikey date]`
+
 `(if (= date (c/to-long (t/today)))`
+
 `(xmlstuff/getweathernow (getcountry city) city apikeytest)`
+
 `(xmlstuff/getweatherfuture (getcountry city) city apikeytest date)))`
 
 
