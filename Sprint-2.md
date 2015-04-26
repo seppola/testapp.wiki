@@ -24,6 +24,8 @@ In dbs.clj
 
     `<wind_kph>9.7</wind_kph>`
 
+* In forecast, these don't exist, so we want to get fcttext_metric instead. 
+
 ### Functions for Mongo
 * In core.clj we call dbs.clj's getobs and storeobs that store an observation for a particular date, if there is not yet a stored record of that observation (for that day & city)
 
