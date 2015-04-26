@@ -35,6 +35,9 @@ In dbs.clj
 `(dbs/getobs date city)))`
 
 
-* In xml.clj we try to get the observations by parsing the xml (with no luck) with `(defn getweathernow [country city apikey])` and `(defn getweatherfuture [country city apikey date]` 
+* In xmlstuff.clj we try to get the observations by parsing the xml (with no luck) with `(defn getweathernow [country city apikey])` and `(defn getweatherfuture [country city apikey date]` 
+
+* So, still to-do is somehow tame the xml parsing. 
+*  History-api should also be used. 
 
 
