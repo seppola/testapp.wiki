@@ -27,8 +27,10 @@ In dbs.clj
 * In core.clj we call dbs.clj's storedb
 
 `(defn getconditions [date city apikey]`
+
 `(if (empty? (dbs/getobs date city))`
 `(dbs/storeobs date city (weather city apikey))`
+
 `(dbs/getobs date city)))`
 
 
