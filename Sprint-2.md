@@ -4,6 +4,7 @@ In this sprint I want to
 * Learn more about Mongo
 * Learn how to handle time series data in Mongo
 * Learn to use Monger
+* Learn to write a little clojurescript front that gets the users input and then retrieves data based on his/her actions depending what the user wants to see. 
 
 ### About MongoDB  & Monger
 In main
